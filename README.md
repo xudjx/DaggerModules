@@ -1,3 +1,5 @@
+
+
 # DaggerModules
 
 
@@ -13,6 +15,7 @@
 Module app
 Module modulea
 Module moduleb
+Module modulekotlin
 
 目前只实现了通过Dagger2注入retrofit接口，其他注入读者可以自行扩展
 
@@ -25,4 +28,3 @@ isBuildModule=true  : 可单独Build modulea 和 moduleb
 
 ![](http://7xopuh.dl1.z0.glb.clouddn.com/WechatIMG187.jpeg)
 ![](http://7xopuh.dl1.z0.glb.clouddn.com/WechatIMG186.jpeg)
-
